@@ -31,11 +31,14 @@
 
 ## 交流群
 
-<p align="center">
-  <img src="docs/qq-group.jpg" alt="Zero-X 交流群" width="300">
-</p>
+<table align="center">
+  <tr>
+    <td align="center"><img src="docs/qq-group.jpg" alt="Zero-X 交流 1 群" width="260"><br><b>1 群 · 764635322</b></td>
+    <td align="center"><img src="docs/qq-group-2.jpg" alt="Zero-X 交流 2 群" width="260"><br><b>2 群 · 1129853613</b></td>
+  </tr>
+</table>
 
-<p align="center">群号 <b>764635322</b> · 扫码或搜索群号加入 · 永久免费</p>
+<p align="center">扫码或搜索群号加入 · 永久免费 · <b>倘若一群人满可加二群</b></p>
 
 ## 满血中转站
 
