@@ -33,12 +33,13 @@
 
 <table align="center">
   <tr>
-    <td align="center"><img src="docs/qq-group.jpg" alt="Zero-X 交流 1 群" width="260"><br><b>1 群 · 764635322</b></td>
-    <td align="center"><img src="docs/qq-group-2.jpg" alt="Zero-X 交流 2 群" width="260"><br><b>2 群 · 1129853613</b></td>
+    <td align="center"><img src="docs/qq-group.jpg" alt="Zero-X 交流 1 群" width="240"><br><b>1 群 · 764635322</b></td>
+    <td align="center"><img src="docs/qq-group-2.jpg" alt="Zero-X 交流 2 群" width="240"><br><b>2 群 · 1129853613</b></td>
+    <td align="center"><img src="docs/qq-group-3.jpg" alt="Zero-X 交流 3 群" width="240"><br><b>3 群 · 1102892555</b></td>
   </tr>
 </table>
 
-<p align="center">扫码或搜索群号加入 · 永久免费 · <b>倘若一群人满可加二群</b></p>
+<p align="center">扫码或搜索群号加入 · 永久免费 · <b>倘若群人满可加二群、三群</b></p>
 
 ## 满血中转站
 
