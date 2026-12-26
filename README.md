@@ -53,6 +53,17 @@
 
 **怎么买兑换码**：进入站点后，在「**兑换码填写处**」或「**公告栏**」可以获取兑换码的购买链接，按链接完成购买后，回到兑换码填写处填入兑换码即可开通。
 
+### Ork TK 中转站
+
+<p align="center"><a href="https://orkai.icu"><img src="docs/orkai-ad.jpg" alt="Ork TK AI API 中转站 · 0.1 倍起 · 满血不限速" width="900"></a></p>
+
+[**orkai.icu**](https://orkai.icu) · Ork TK AI API 中转站 · 一个 API 连接所有大模型
+
+- 主流模型**全部 0.1 倍起**（GPT · Claude · DeepSeek · GLM · Kimi · Qwen · Grok · MiniMax）
+- **满血不限速** · 全模型直连 · 多节点负载均衡
+- **优惠活动多多**
+- **注册赠送测试额度**，试用满意后随用随充
+
 ## 能力覆盖
 
 - 九个 AI 客户端一键注入：Codex / Claude / Cursor / OpenCode / WorkBuddy / DeepSeek Harness / 豆包 等
